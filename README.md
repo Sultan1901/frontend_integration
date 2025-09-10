@@ -1,0 +1,1 @@
+to run this project just run npm install then run npm start in command line 
